@@ -192,7 +192,7 @@ smartpitchbooking/
 
 ### 1️⃣ Clone project
 ```bash
-git clone https://github.com/doanthetin193/smart_pitch_booking.git
+git clone ...
 cd smart_pitch_booking
 ```
 
@@ -307,19 +307,6 @@ npm run dev
 - 🛡️ **Role-based Auth** - @PreAuthorize
 - 🌐 **CORS Config** - Frontend access
 
----
-
-## 🧪 Testing
-
-**55 Test Cases** bao gồm:
-- ✅ Authentication: 8 cases
-- ✅ Pitch Management: 10 cases
-- ✅ Search & Filter: 7 cases
-- ✅ Booking: 10 cases
-- ✅ Reviews: 6 cases
-- ✅ Statistics: 4 cases
-- ✅ Admin: 6 cases
-- ✅ Profile: 4 cases
 
 ---
 

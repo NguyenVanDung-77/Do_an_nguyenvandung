@@ -107,7 +107,7 @@ const Home = () => {
           </div>
           <div style={styles.heroImageWrapper}>
             <img 
-              src="/wc26.jpg" 
+              src="/rwc.png" 
               alt="Football Champion" 
               style={styles.heroImage}
             />
